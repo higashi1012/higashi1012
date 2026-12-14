@@ -41,7 +41,7 @@
 <p>
   <a href="https://cloud.google.com/learn/certification"><img src="https://img.shields.io/badge/GCP-Cloud_Digital_Leader_(2024.12)-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Cloud Digital Leader" /></a>
   <a href="https://cloud.google.com/learn/certification"><img src="https://img.shields.io/badge/GCP-Associate_Cloud_Engineer_(2024.12)-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Associate Cloud Engineer" /></a>
-  <a href="https://cloud.google.com/learn/certification"><img src="https://img.shields.io/badge/GCP-Professional_Cloud_Architect_(2024.12)-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Professional Cloud Architect" /></a>
+  <a href="https://cloud.google.com/learn/certification"><img src="https://img.shields.io/badge/GCP-Professional_Cloud_Architect_(2025.01)-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Professional Cloud Architect" /></a>
 </p>
 
 ### Python / Linux / IPA
